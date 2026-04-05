@@ -22,4 +22,5 @@ This image is from the game Silent Hill 4: The Room. I'm using this to create id
 <img src="https://raw.githubusercontent.com/WindyVG-Starter/Single_Player_Map/refs/heads/main/Apartment%20world.webp" width="500" height="450">
 
 Game: Daisy's Farm
+
 <img src="https://raw.githubusercontent.com/WindyVG-Starter/Single_Player_Map/refs/heads/main/Daisy's%20Farm.jpg" width="500" height="450">
