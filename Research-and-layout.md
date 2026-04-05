@@ -1,1 +1,2 @@
 ## Real World Reference
+At first, I was thinking of a flesh hospital as the setting, but after looking at my main source for inspiration, Alice Madness Returns. I thought to myself. "There's already enough Alice in Wonderland inspiration games/concept. Let's create something different." With that mindset, my heart decided
