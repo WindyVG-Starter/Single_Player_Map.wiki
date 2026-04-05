@@ -10,4 +10,5 @@ At first, I was thinking of a flesh hospital as the setting, but after looking a
 ## In-Game Reference
 For the in-game reference, I'm mostly using this selection to research and brainstorm how the layout would look, instead of the aesthetic. I already have some ideas in the Real World Reference part, which visually shows what I envision. What I'm trying to aim for is a feeling of an "open world", which is what I think a farm is, an open, endless grassland with some buildings stuck in some spaces.
 <img src="https://raw.githubusercontent.com/WindyVG-Starter/Single_Player_Map/refs/heads/main/StarWarsLayout.png" width="500" height="450">
+
 I took this Star Wars Battlefront 2 image from this website: https://devforum.roblox.com/t/how-to-do-level-design-for-an-large-scale-fps-game/243164/3 for inspiration and how I imagine my layout to be later on, but I'm not expecting it to be super big to the point that my map will crash. I will try to find a way to resize it, but it still fits what I want for my map.
