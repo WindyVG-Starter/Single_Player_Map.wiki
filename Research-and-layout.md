@@ -15,5 +15,5 @@ For the in-game reference, I'm mostly using this selection to research and brain
 I took this Star Wars Battlefront 2 image from this website: https://devforum.roblox.com/t/how-to-do-level-design-for-an-large-scale-fps-game/243164/3 for inspiration and how I imagine my layout to be later on, but I'm not expecting it to be super big to the point that my map will crash. I will try to find a way to resize it, but it still fits what I want for my map.
 
 #
-This image is from the game Silent Hill 4: The Room. I'm using this to create ideas for the flesh parts that will 
+This image is from the game Silent Hill 4: The Room. I'm using this to create ideas for the flesh parts that will be in later and near the end of the level. 
 <img src="https://raw.githubusercontent.com/WindyVG-Starter/Single_Player_Map/refs/heads/main/Apartment%20world.webp" width="500" height="450">
