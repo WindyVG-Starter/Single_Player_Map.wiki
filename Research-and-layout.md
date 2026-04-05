@@ -4,6 +4,8 @@ At first, I was thinking of a flesh hospital as the setting, but after looking a
 <img src="https://raw.githubusercontent.com/WindyVG-Starter/Single_Player_Map/refs/heads/main/RedBarnAtNight.jpg" width="500" height="500">
 <img src="https://raw.githubusercontent.com/WindyVG-Starter/Single_Player_Map/refs/heads/main/BarnAtNight.webp" width="500" height="500">
 <img src="https://raw.githubusercontent.com/WindyVG-Starter/Single_Player_Map/refs/heads/main/SheepsAtNight.jpg" width="500" height="500">
+#
+Using this image to show how I imagine the walls, which are crawling with creepy fresh, mixes with other living things, such as mushrooms, wild grass that is found outside of the farm.
 <img src="https://raw.githubusercontent.com/WindyVG-Starter/Single_Player_Map/refs/heads/main/SkinWall.webp" width="500" height="500">
 
 
