@@ -20,3 +20,4 @@ I took this Star Wars Battlefront 2 image from this website: https://devforum.ro
 #
 This image is from the game Silent Hill 4: The Room. I'm using this to create ideas for the flesh parts that will be in later and near the end of the level. 
 <img src="https://raw.githubusercontent.com/WindyVG-Starter/Single_Player_Map/refs/heads/main/Apartment%20world.webp" width="500" height="450">
+<img src="https://raw.githubusercontent.com/WindyVG-Starter/Single_Player_Map/refs/heads/main/Daisy's%20Farm.jpg" width="500" height="450">
