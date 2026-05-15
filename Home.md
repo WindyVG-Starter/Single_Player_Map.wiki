@@ -34,7 +34,7 @@ V
 [[7. Playtesting.md 1 & 2]]
 
 <p align="center">
-[[8. Lighting and Textures]
+[[8. Lighting and Textures]]
 
 <p align="center">
-[[9. Full Video]
+[[9. Full Video]]
