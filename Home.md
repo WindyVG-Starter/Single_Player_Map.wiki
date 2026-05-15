@@ -22,7 +22,7 @@ V
 [[3. Areas and Bubble Diagram]]
 
 <p align="center">
-[[4. Top-down Iayout]]
+[[4. Top-down Layout]]
 
 <p align="center">
 [[5. Blockout]]
