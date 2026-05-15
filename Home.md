@@ -22,10 +22,10 @@ V
 [[3. Areas and Bubble Diagram]]
 
 <p align="center">
-[[4. Top-down layout]]
+[[4. Top-down Iayout]]
 
 <p align="center">
-[[5. Blackout]]
+[[5. Blockout]]
 
 <p align="center">
 [[6. Gameplay and Iteration]]
